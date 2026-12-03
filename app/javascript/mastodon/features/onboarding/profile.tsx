@@ -238,7 +238,7 @@ export const Profile: React.FC<{
           />
 
           <TextAreaField
-            maxLength={500}
+            maxLength={1000}
             label={
               <FormattedMessage
                 id='onboarding.profile.note'
